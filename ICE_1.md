@@ -16,10 +16,7 @@ Please write a wiki document and include:
 
 $python
 Enter the following short program inside the python interactive shell:
->>>import tensorflow as tf
->>>hello=tf.constant('Hello, TensorFlow!')
->>>sess=tf.Session()
->>>print(sess.run(hello))
+
 
 
  
