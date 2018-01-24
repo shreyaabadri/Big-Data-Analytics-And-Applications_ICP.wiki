@@ -30,13 +30,13 @@ Enter the following short program inside the python interactive shell:
 
 **ZENHUB TOOL**
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/zenhub.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/zenhub.png">
 
 **ANDROID STUDIO IDE**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/android%20studio%201.png">
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/android%20studio%202.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/android%20studio%202.png">
 
 **PYCHARM IDE**
 
@@ -44,26 +44,26 @@ Enter the following short program inside the python interactive shell:
 
 **INTELLIJ IDE**
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/intellij.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/intellij.png">
 
 **SBT INSTALLATION**
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/sbt%201.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/sbt%201.png">
 
-<img arc="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/sbt%202.png">
+<img arc="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/sbt%202.png">
 
 **SPARK**
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/spark%20build.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/spark%20build.png">
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/spark%20shell.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/spark%20shell.png">
 
 **PYTHON** 
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/python%201.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/python%201.png">
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/python%202.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/python%202.png">
 
 **TENSORFLOW**
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICP_1/Documentation/tensorflow.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/tensorflow.png">
