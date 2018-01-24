@@ -15,10 +15,14 @@ Please write a wiki document and include:
 * Screenshot of the following script to check the tensorflow installation-
 
 $python
+
 Enter the following short program inside the python interactive shell:
 
+### Answer
 
+**GITHUB DESKTOP**
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_1/Documentation/github%20desktop.png">
  
 
 
