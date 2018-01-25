@@ -1,6 +1,6 @@
 # BIG DATA ANALYTICS AND APPLICATIONS 
 
-### TEAM MEMBERS : Shreyaa Sridhar , Khushbu Shashikant Kolhe 
+### TEAM MEMBERS : Shreyaa Sridhar , Khushbu Kolhe 
 
 # IN-CLASS EXERCISE #1
 
