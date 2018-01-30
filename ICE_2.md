@@ -4,10 +4,12 @@
 
 ### **Team Members**
 
-Lab ID : 5-1
-### ** Name & Class ID :** 
-### Shreyaa Sridhar - 21 
-### Khushbu Shashikant Kolhe - 9 
+** Name & Class ID :** 
+
+Shreyaa Sridhar - 21 
+Khushbu Shashikant Kolhe - 9 
+
+**Lab ID : 5-1**
 
 ## Objective
 
