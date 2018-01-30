@@ -13,6 +13,7 @@ Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9
 
 Write a spark program to group the words in a given text file based on their starting letters.
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/example-in-out.JPG">
 
 ## Features
 
