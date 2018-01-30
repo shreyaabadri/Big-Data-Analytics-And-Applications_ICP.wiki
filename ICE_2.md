@@ -16,13 +16,17 @@ Write a spark program to group the words in a given text file based on their sta
 
 ## Features
 
-## Steps (for each step, explain about input/output/code snippet including screenshots)
+* parallelize() - Parallelized collections are created by calling SparkContext’s parallelize method on an existing collection in your driver program. The elements of the collection are copied to form a distributed dataset that can be operated on in parallel.  
 
-1. The libraries are imported and then we initialize spark.
+* groupBy() - GroupBy method takes a predicate function as its parameter and uses it to group elements by key and values into a Map collection.
 
-2. Parallelized collections are created by calling SparkContext’s parallelize method on an existing collection in your driver program. The elements of the collection are copied to form a distributed dataset that can be operated on in parallel. This is considered as our input. 
+## Steps involved
 
-3.     
+1. The spark libraries are imported and then we initialize spark.
+
+2. Input is taken in the form of parallelized collection using parallelize() function. 
+
+3. To group based on the first letter, we have used groupBy() function.
 
 4. Then the data is stored in folder Output.
 
@@ -33,6 +37,8 @@ Write a spark program to group the words in a given text file based on their sta
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/code%202.png">
 
 6. Outputs were generated successfully.
+
+Group the input values based on their first letter and saved in the output file.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%201.png">
 
