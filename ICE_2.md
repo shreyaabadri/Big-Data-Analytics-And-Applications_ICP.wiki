@@ -38,7 +38,7 @@ Write a spark program to group the words in a given text file based on their sta
 
 6. Outputs were generated successfully.
 
-Group the input values based on their first letter and saved in the output file.
+Output is obtained by grouping the input values based on their first letter and save in the output file.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%201.png">
 
