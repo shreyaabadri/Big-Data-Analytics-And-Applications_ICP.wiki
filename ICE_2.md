@@ -2,8 +2,10 @@
 
 ## IN-CLASS EXERCISE #2
 
-### **Lab ID :** 5-1
-### **Team Members Name & Class ID :** 
+### **Team Members**
+
+Lab ID : 5-1
+### ** Name & Class ID :** 
 ### Shreyaa Sridhar - 21 
 ### Khushbu Shashikant Kolhe - 9 
 
