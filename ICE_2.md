@@ -2,7 +2,7 @@
 
 ## IN-CLASS EXERCISE #2
 
-### Team Members
+## Team Members
 
 **Name & Class ID :** 
 Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9 
