@@ -53,6 +53,10 @@ The following Map Reduce concept is used on the input to achieve the output.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/mapreduce-concept.png">
 
+## Source Code 
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_2/Source%20code
+
 ## Configuration 
 
 * Intellij IDE 
@@ -61,11 +65,11 @@ The following Map Reduce concept is used on the input to achieve the output.
 
 ## Contribution
 
-We equally contributed for this assignment.
+We contributed equally for this assignment.
 
-Shreyaa Sridhar - 50%
+Shreyaa Sridhar(21) - 50%
 
-Khushbu Shashikant Kolhe - 50%
+Khushbu Shashikant Kolhe(9) - 50%
 
 ## References
 
