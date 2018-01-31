@@ -47,12 +47,23 @@ Output is obtained by grouping the input values based on their first letter and 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%203.png">
 
+## Map Reduce Concept Used
+
+The following Map Reduce concept is used on the input to achieve the output.
+
+## Configuration 
+
+* Intellij IDE 
+
+* Apache Spark( we have used the spark 2.2.1 version )
+
 ## Contribution
 
 We equally contributed for this assignment.
 
 Shreyaa Sridhar - 50%
-Khushbhu Kolhe - 50%
+
+Khushbu Shashikant Kolhe - 50%
 
 ## References
 
