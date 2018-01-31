@@ -51,6 +51,8 @@ Output is obtained by grouping the input values based on their first letter and 
 
 The following Map Reduce concept is used on the input to achieve the output.
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/mapreduce-concept.png">
+
 ## Configuration 
 
 * Intellij IDE 
