@@ -45,6 +45,12 @@ Linear Regression - Linear regression is a popular method to predict a categoric
 
 6. Saved the class in the output file
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/linear_code1.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/linear_code2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/linear_regression.png">
+
 
 ### KMeansClustering
 
@@ -65,12 +71,33 @@ Linear Regression - Linear regression is a popular method to predict a categoric
 
 5. Code ran successfully and outputs were generated successfully.
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans_code1.png">
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans_code2.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans_code3.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans.png">
+
+<img src='https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_50.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_4_50.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_20.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_4_20.png">
 
 
 ## Source Code 
 
-https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_3/Source%20code
+### Linear Regression 
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_3/Source%20Code/Linear
+
+### KMeans Clustering
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_3/Source%20Code/kMeans
+
 
 ## Configuration 
 
