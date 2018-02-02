@@ -63,29 +63,14 @@ Linear Regression - Linear regression is a popular method to predict a categoric
 7. Repeat the same for four classes of cluster
 
 
-5. Code ran successfully. 
+5. Code ran successfully and outputs were generated successfully.
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/code%202.png">
 
-6. Outputs were generated successfully.
 
-Output is obtained by grouping the input values based on their first letter and save in the output file.
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%201.png">
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%202.png">
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%203.png">
-
-## Map Reduce Concept Used
-
-The following Map Reduce concept is used on the input to achieve the output.
-
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/mapreduce-concept.png">
 
 ## Source Code 
 
-https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_2/Source%20code
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_3/Source%20code
 
 ## Configuration 
 
