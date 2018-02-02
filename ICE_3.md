@@ -79,7 +79,7 @@ Linear Regression - Linear regression is a popular method to predict a categoric
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans.png">
 
-<img src='https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_50.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_50.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_4_50.png">
 
