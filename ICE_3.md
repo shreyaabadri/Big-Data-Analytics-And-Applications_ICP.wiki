@@ -1,0 +1,110 @@
+# BIG DATA ANALYTICS AND APPLICATIONS 
+
+## IN-CLASS EXERCISE #2
+
+## Team Members
+
+**Name & Class ID :** 
+Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9 
+
+**Lab ID :** 5-1
+
+## Objective
+
+Implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
+1.Build the model using 50 iterations
+2.Split data into 70% training and 30% testing
+3.Report Training Mean Square Error
+4.Report Test Mean Square Error
+
+K-Mean Clustering:Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set.
+1.Cluster the data into 3 and 4 classes
+2.Evaluate clustering by computing Within Set Sum of Squared Errors
+3.Compare their results
+
+## Features
+
+K-means - K-means is one of the most commonly used clustering algorithms that clusters the data points into a predefined number of clusters. k is the number of desired clusters. 
+
+Linear Regression - Linear regression is a popular method to predict a categorical response. It is a special case of Generalized Linear models that predicts the probability of the outcomes. In spark.ml linear regression can be used to predict a binary outcome by using binomial Linear regression, or it can be used to predict a multiclass outcome by using multinomial linear regression. 
+
+
+## Steps involved
+
+### Linear Regression
+
+1. The spark libraries are imported and then we initialize spark.
+
+2. Loading the data from 3D_spatial_network.txt and parse it. 
+
+3. Split data into training (70%) and test (30%).
+
+4. Building the model number of iterations =50 and stepsize= 0.00000001
+
+5. Evaluated the model on test and compute the training error
+
+6. Saved the class in the output file
+
+
+### KMeansClustering
+
+1. The spark libraries are imported and then we initialize spark.
+
+2. Loading the data from 3D_spatial_network.txt and parse it. 
+
+3. Cluster the data into three classes using KMeans.
+
+4. Evaluate clustering by computing Within Set Sum of Squared Errors.
+
+5. Predict and analyse clusters are in training data 
+
+6. Saved the class in the output file
+
+7. Repeat the same for four classes of cluster
+
+
+5. Code ran successfully. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/code%202.png">
+
+6. Outputs were generated successfully.
+
+Output is obtained by grouping the input values based on their first letter and save in the output file.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%201.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%202.png">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/output%203.png">
+
+## Map Reduce Concept Used
+
+The following Map Reduce concept is used on the input to achieve the output.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_2/Documentation/mapreduce-concept.png">
+
+## Source Code 
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_2/Source%20code
+
+## Configuration 
+
+* Intellij IDE 
+
+* Apache Spark( we have used the spark 2.2.1 version )
+
+## Contribution
+
+We contributed equally for this assignment.
+
+Shreyaa Sridhar(21) - 50%
+
+Khushbu Shashikant Kolhe(9) - 50%
+
+## References
+
+https://spark.apache.org/examples.html
+
+https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html
+
+https://www.tutorialkart.com/apache-spark/scala-spark-shell-example/
