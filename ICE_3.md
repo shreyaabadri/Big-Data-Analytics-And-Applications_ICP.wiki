@@ -117,6 +117,10 @@ Khushbu Shashikant Kolhe(9) - 50%
 
 https://spark.apache.org/examples.html
 
-https://spark.apache.org/docs/2.2.0/rdd-programming-guide.html
+https://spark.apache.org/docs/1.5.2/mllib-linear-methods.html
 
-https://www.tutorialkart.com/apache-spark/scala-spark-shell-example/
+https://spark.apache.org/docs/2.2.0/ml-clustering.html
+
+https://spark.apache.org/docs/2.2.0/mllib-clustering.html
+
+https://spark.apache.org/docs/1.2.2/mllib-clustering.html
