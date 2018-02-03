@@ -11,22 +11,29 @@ Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9
 
 ## Objective
 
-Implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
+To implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
+
 1.Build the model using 50 iterations
+
 2.Split data into 70% training and 30% testing
+
 3.Report Training Mean Square Error
+
 4.Report Test Mean Square Error
 
 K-Mean Clustering:Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set.
+
 1.Cluster the data into 3 and 4 classes
+
 2.Evaluate clustering by computing Within Set Sum of Squared Errors
+
 3.Compare their results
 
 ## Features
 
-K-means - K-means is one of the most commonly used clustering algorithms that clusters the data points into a predefined number of clusters. k is the number of desired clusters. 
+**K-means -** K-means is one of the most commonly used clustering algorithms that clusters the data points into a predefined number of clusters. k is the number of desired clusters. 
 
-Linear Regression - Linear regression is a popular method to predict a categorical response. It is a special case of Generalized Linear models that predicts the probability of the outcomes. In spark.ml linear regression can be used to predict a binary outcome by using binomial Linear regression, or it can be used to predict a multiclass outcome by using multinomial linear regression. 
+**Linear Regression -** Linear regression is a popular method to predict a categorical response. It is a special case of Generalized Linear models that predicts the probability of the outcomes. In spark.ml linear regression can be used to predict a binary outcome by using binomial Linear regression, or it can be used to predict a multiclass outcome by using multinomial linear regression. 
 
 
 ## Steps involved
