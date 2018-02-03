@@ -13,21 +13,21 @@ Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9
 
 To implement Linear Regression Model on provided 3D Road Network (North Jutland, Denmark) Data Set.
 
-1.Build the model using 50 iterations
+1. Build the model using 50 iterations
 
-2.Split data into 70% training and 30% testing
+2. Split data into 70% training and 30% testing
 
-3.Report Training Mean Square Error
+3. Report Training Mean Square Error
 
-4.Report Test Mean Square Error
+4. Report Test Mean Square Error
 
 K-Mean Clustering:Implement K-Mean Clustering on provided 3D Road Network (North Jutland, Denmark) Data Set.
 
-1.Cluster the data into 3 and 4 classes
+1. Cluster the data into 3 and 4 classes
 
-2.Evaluate clustering by computing Within Set Sum of Squared Errors
+2. Evaluate clustering by computing Within Set Sum of Squared Errors
 
-3.Compare their results
+3. Compare their results
 
 ## Features
 
