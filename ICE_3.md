@@ -111,6 +111,9 @@ Test Mean Squared Error = 1.9011546678205304E16
 
 ## Comparing the KMeans result
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/result.png">
+
+The table shows that the error is more when there is three classes of clusters irrespective of any number of iterations. When there is four classes of clusters it shows a huge difference in the WSSS Error considering 50 and 20 iterations. The Kmeans model shows since the error is less when 4 classes and 50 iterations are used , it a better model. 
 
 ## Source Code 
 
