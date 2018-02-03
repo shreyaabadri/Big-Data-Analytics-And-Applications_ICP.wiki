@@ -5,6 +5,7 @@
 ## Team Members
 
 **Name & Class ID :** 
+
 Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9 
 
 **Lab ID :** 5-1
@@ -60,7 +61,11 @@ Shreyaa Sridhar - 21  &  Khushbu Shashikant Kolhe - 9
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/linear_regression.png">
 
-Output Values : 
+**Output Values :**
+
+Training Mean Squared Error = 1.9917554352564056E16
+
+Test Mean Squared Error = 1.9011546678205304E16
 
 ### KMeansClustering
 
@@ -68,7 +73,7 @@ Output Values :
 
 2. Loading the data from 3D_spatial_network.txt and parse it. 
 
-3. Cluster the data into three classes using KMeans.
+3. Cluster the data into three classes using KMeans for 50 and 20 iterations.
 
 4. Evaluate clustering by computing Within Set Sum of Squared Errors.
 
@@ -76,10 +81,7 @@ Output Values :
 
 6. Saved the class in the output file
 
-7. Repeat the same for four classes of cluster
-
-
-5. Code ran successfully and outputs were generated successfully.
+7. Repeat the same for four classes of cluster for 50 and 20 iterations.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans_code1.png">
 
@@ -87,15 +89,27 @@ Output Values :
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans_code3.png">
 
+8. Code ran successfully and outputs were generated successfully.The models built were saved as folders.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/kmeans.png">
+
+**Output for KMeans for 3 classes and 50 iterations :**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_50.png">
 
+**Output for KMeans for 4 classes and 50 iterations :** 
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_4_50.png">
+
+**Output for KMeans for 3 classes and 20 iterations :** 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_3_20.png">
 
+**Output for KMeans for 4 classes and 50 iterations :** 
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_3/Documentation/output_kmeans_4_20.png">
+
+## Comparing the KMeans result
 
 
 ## Source Code 
