@@ -47,3 +47,5 @@ Khushbu Shashikant Kolhe(9) - 50%
 https://spark.apache.org/docs/1.6.1/mllib-evaluation-metrics.html
 
 http://www.ritchieng.com/machine-learning-evaluate-classification-model/
+
+https://machinelearningmastery.com/confusion-matrix-machine-learning/
