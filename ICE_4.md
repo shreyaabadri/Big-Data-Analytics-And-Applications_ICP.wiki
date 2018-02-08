@@ -45,3 +45,5 @@ Khushbu Shashikant Kolhe(9) - 50%
 ## References
 
 https://spark.apache.org/docs/1.6.1/mllib-evaluation-metrics.html
+
+http://www.ritchieng.com/machine-learning-evaluate-classification-model/
