@@ -21,7 +21,7 @@ To calculate the Confusion Matrix for the below data and also compute Accuracy, 
 Confusion Matrix: 
         A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known. The confusion matrix itself is relatively simple to understand, but the related terminology can be confusing.
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png ">
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
 
 True Positive (TP) - Action is positive and prediction is also positive
 True Negative (TN) - Action is negative and prediction is also negative
