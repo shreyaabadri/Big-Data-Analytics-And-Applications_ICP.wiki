@@ -24,8 +24,11 @@ Confusion Matrix:
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
 
 True Positive (TP) - Action is positive and prediction is also positive
+
 True Negative (TN) - Action is negative and prediction is also negative
+
 False Positive (FP) - Action is negative but prediction is positive
+
 False Negative (FN) - Action is positive but prediction is negative
 
 
