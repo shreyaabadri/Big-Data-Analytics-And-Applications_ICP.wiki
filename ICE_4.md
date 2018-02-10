@@ -23,7 +23,7 @@ Confusion Matrix:
 
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
 
-<img width=25% height=45% src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Input.png>
+<img width="25%" height="45%" src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Input.png ">
 
 
 True Positive (TP) - Action is positive and prediction is also positive
