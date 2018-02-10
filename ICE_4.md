@@ -37,21 +37,21 @@ Input is the comma separated text file sample.txt as shown below
 
 Loading the data from sample.txt and parse it. Assign the decimal values to man and woman such as man = 0.0 and woman = 1.0
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Part1Code.png>
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Part1Code.png )
 
 Forming the confusion matrix using the MulticlassMetrics().
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/FormingConfusionMatrix.png>
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/FormingConfusionMatrix.png )
 
 
 Calculating accuracy, Misclassification Rate, True Positive Rate, False Positive Rate, Specificity,Precision,Prevalence.
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/ParametersOutput.png>
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/ParametersOutput.png )
+
 
 Output
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png>
-
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png> )
 
 ## Source Code 
 
