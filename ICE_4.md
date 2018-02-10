@@ -16,6 +16,8 @@ To calculate the Confusion Matrix for the below data and also compute Accuracy, 
 
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/dataset.JPG)
 
+<img width="25%" height="45%" src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/dataset.JPG">
+
 ## Features
 
 Confusion Matrix: 
@@ -23,7 +25,7 @@ Confusion Matrix:
 
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
 
-<img width="25%" height="45%" src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Input.png ">
+
 
 
 True Positive (TP) - Action is positive and prediction is also positive
