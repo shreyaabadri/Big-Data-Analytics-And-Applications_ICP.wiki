@@ -14,7 +14,7 @@ Shreyaa Sridhar - 21
 ## Objective
 To calculate the Confusion Matrix for the below data and also compute Accuracy, Misclassification Rate, True Positive Rate, False Positive Rate, Specificity, Precision and Prevalence. 
 
-<img width=25% height=25% src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/dataset.JPG">
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/dataset.JPG" )
 
 ## Features
 
