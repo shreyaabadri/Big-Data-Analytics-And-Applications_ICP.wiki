@@ -23,9 +23,6 @@ Confusion Matrix:
 
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
 
-
-
-
 True Positive (TP) - Action is positive and prediction is also positive
 True Negative (TN) - Action is negative and prediction is also negative
 False Positive (FP) - Action is negative but prediction is positive
@@ -36,7 +33,8 @@ False Negative (FN) - Action is positive but prediction is negative
 ## Steps involved
 
 Input is the comma separated text file sample.txt as shown below
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Input.png>
+
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Input.png )
 
 Loading the data from sample.txt and parse it. Assign the decimal values to man and woman such as man = 0.0 and woman = 1.0
 
@@ -54,7 +52,7 @@ Calculating accuracy, Misclassification Rate, True Positive Rate, False Positive
 
 Output
 
-![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png> )
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png)
 
 ## Source Code 
 
