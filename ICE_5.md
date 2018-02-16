@@ -30,29 +30,29 @@ Histogram generated from LAB2 :-
 ![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png)
 
 Image Classification from LAB 2:-
-!(IMAGE1)[https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
-]
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
+)
 
 Superstatic command :- 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/command%20prompt.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/command%20prompt.png)
 
 Server Launched:-
 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/server%20launched.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/server%20launched.png)
 
 Prediction Test:-
 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%201.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%201.png)
 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%202.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%202.png)
 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%203.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%203.png)
 
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%204.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%204.png)
 
 
 Prediction Displayed on the server side:-
-![https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%20displayed%20on%20server%20side.png](IMAGE1)
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/prediction%20displayed%20on%20server%20side.png)
 
 
 
