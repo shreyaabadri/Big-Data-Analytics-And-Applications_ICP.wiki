@@ -23,7 +23,8 @@ Then to bind the data and display it in browser. It should show and predict diff
 ## Steps involved
  
 Histogram generated from LAB2 :-
-!(IMAGE1)[https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png]
+
+![IMAGE1][https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png]
 
 Image Classification from LAB 2:-
 !(IMAGE1)[https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
