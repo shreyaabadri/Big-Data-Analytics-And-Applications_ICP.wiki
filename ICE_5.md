@@ -40,7 +40,7 @@ False Negative (FN) - Action is positive but prediction is negative
 Histogram , predict test image and confusion matrix for ICE 4 is available in https://drive.google.com/open?id=1i4x8tpLGHnZLU4ukTwR0CEr6G8zDxrRp (since the size of file is too big not able to add to github )
 
 
-
+Histogram and test image prediction for ICE 5 is available in https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/Histogram%20and%20prediction%20ICE%205.pdf
 
 
 ## Source Code 
