@@ -81,5 +81,3 @@ Khushbu Shashikant Kolhe(9) - 50%
 
 Shreyaa Sridhar(21) - 50%
 
-## References
-
