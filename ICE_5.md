@@ -27,7 +27,7 @@ Histogram generated from LAB2 :-
 ![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png)
 
 
-![IMAGE1][https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png]
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png)
 
 Image Classification from LAB 2:-
 !(IMAGE1)[https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
