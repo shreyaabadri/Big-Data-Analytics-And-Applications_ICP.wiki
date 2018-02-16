@@ -21,17 +21,15 @@ By using the Spark API code explained in class perform Image classification usin
 Then to bind the data and display it in browser. It should show and predict different images using dataset from the previously done Lab 2 assignment. 
 
 ## Steps involved
+
+Model Generated from LAB 2:-
+![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
+)
  
 Histogram generated from LAB2 :-
 
-![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png)
-
-
 ![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png)
 
-Image Classification from LAB 2:-
-![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
-)
 
 Superstatic command :- 
 ![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/command%20prompt.png)
