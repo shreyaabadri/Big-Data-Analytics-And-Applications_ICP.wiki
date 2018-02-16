@@ -24,6 +24,9 @@ Then to bind the data and display it in browser. It should show and predict diff
  
 Histogram generated from LAB2 :-
 
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Output.png)
+
+
 ![IMAGE1][https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/histogram.png]
 
 Image Classification from LAB 2:-
