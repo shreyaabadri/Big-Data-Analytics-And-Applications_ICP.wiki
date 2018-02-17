@@ -21,6 +21,14 @@ By using the Spark API code explained in class perform Image classification usin
 
 Then to bind the data and display it in browser. It should show and predict different images using dataset from the previously done Lab 2 assignment. 
 
+## Features
+
+### Random Forest Model
+
+Random forests or random decision forests are an ensemble learning method for classification, regression and other tasks, that operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes (classification) or mean prediction (regression) of the individual trees.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/rf1.JPG">
+
 ## Steps involved
 
 **Model Generated from LAB 2**
