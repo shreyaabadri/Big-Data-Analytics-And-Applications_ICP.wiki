@@ -31,7 +31,10 @@ Random forests or random decision forests are an ensemble learning method for cl
 
 ## Steps involved
 
+In this assignment, we have considered three class - **breakfast_burrito , chocolate_cake, french_fries and chicken_curry** , related to our project ( which is about Food recognition ). 
+
 **Model Generated from LAB 2**
+
 ![IMAGE1](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_5/Documentation/image%20classification%20icp%204%20output.png
 )
  
@@ -89,6 +92,9 @@ https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/mas
 
 * Apache Spark( we have used the spark 2.2.1 version )
 
+* NodeJS 
+
+
 ## Contribution
 
 We contributed equally for this assignment.
@@ -97,5 +103,5 @@ Khushbu Shashikant Kolhe(9) - 50%
 
 Shreyaa Sridhar(21) - 50%
 
-## References
+
 
