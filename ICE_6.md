@@ -101,7 +101,7 @@ Then the Random Forest Model is run and confusion matrix and accuracy was genera
 
 ### Summary
 
-Based on our video , the accuracy of the model is 33% which same in decision tree and random forest calculation.
+Based on our video , the accuracy of the model is 33% which same in both decision tree and random forest calculation.
 
 ## Source Code 
 
