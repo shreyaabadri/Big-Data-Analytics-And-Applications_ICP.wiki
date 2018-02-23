@@ -99,6 +99,10 @@ Then the Random Forest Model is run and confusion matrix and accuracy was genera
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_6/Documentation/RandomForestConfusionMatrix.png">
 
+### Summary
+
+Based on our video , the accuracy of the model is 33% which same in decision tree and random forest calculation.
+
 ## Source Code 
 
 ### Feature Extraction
