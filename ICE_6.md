@@ -25,8 +25,16 @@ Random forests or random decision forests are an ensemble learning method for cl
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/rf1.JPG">
 
+
 ### Decision Tree Model
 
+Decision tree learning uses a decision tree (as a predictive model) to go from observations about an item (represented in the branches) to conclusions about the item's target value (represented in the leaves). It is one of the predictive modelling approaches used in statistics, data mining and machine learning. Tree models where the target variable can take a discrete set of values are called classification trees; in these tree structures, leaves represent class labels and branches represent conjunctions of features that lead to those class labels. Decision trees where the target variable can take continuous values (typically real numbers) are called regression trees.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/decisiontree1.JPG">
+
+Information Gain from a decision tree is calculated by 
+ 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/decisiontree2.JPG">
 
 ### Confusion Matrix
 
@@ -45,6 +53,13 @@ False Negative (FN) - Action is positive but prediction is negative
 
 ### Accuracy 
 
+Accuracy of a model is given by how often is the classifier correct. Formula Used to calculate the accuracy of a model is 
+
+**Accuracy = (TP+TN)/total**
+
+### OpenIMAJ
+
+OpenIMAJ is a set of libraries and tools for multimedia content analysis and content generation. OpenIMAJ is very broad and contains everything from state-of-the-art computer vision and advanced data clustering, through to software that performs analysis on the content, layout and structure of webpages.
 
 ## Steps involved
 
