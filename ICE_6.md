@@ -25,6 +25,27 @@ Random forests or random decision forests are an ensemble learning method for cl
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-and-Applications-Lab-Assignments/blob/master/LAB2/Documentation/rf1.JPG">
 
+### Decision Tree Model
+
+
+### Confusion Matrix
+
+A confusion matrix is a table that is often used to describe the performance of a classification model (or "classifier") on a set of test data for which the true values are known. The confusion matrix itself is relatively simple to understand, but the related terminology can be confusing.
+
+![image](https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_4/Documentation/Diagram.png )
+
+True Positive (TP) - Action is positive and prediction is also positive
+
+True Negative (TN) - Action is negative and prediction is also negative
+
+False Positive (FP) - Action is negative but prediction is positive
+
+False Negative (FN) - Action is positive but prediction is negative
+ 
+
+### Accuracy 
+
+
 ## Steps involved
 
 In this assignment, we have considered three class - **breakfast_burrito , chocolate_cake, french_fries and chicken_curry** , related to our project ( which is about Food recognition ). 
