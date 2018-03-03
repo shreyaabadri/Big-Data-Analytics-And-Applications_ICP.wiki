@@ -33,23 +33,19 @@ Also, add noise to the training data(trX,trY).
 
 ## Features
 
-**Tensorflow**
+### Tensorflow
 
-**numpy.random.randn**
+TensorFlow™ is an open source software library for numerical computation using data flow graphs. Nodes in the graph represent mathematical operations, while the graph edges represent the multidimensional data arrays (tensors) communicated between them. The flexible architecture allows you to deploy computation to one or more CPUs or GPUs in a desktop, server, or mobile device with a single API. TensorFlow was originally developed by researchers and engineers working on the Google Brain Team within Google's Machine Intelligence research organization for the purposes of conducting machine learning and deep neural networks research, but the system is general enough to be applicable in a wide variety of other domains as well.
+
+### numpy.random.randn
 
 Return a sample (or samples) from the “standard normal” distribution.
 
 If positive, int_like or int-convertible arguments are provided, randn generates an array of shape (d0, d1, ..., dn), filled with random floats sampled from a univariate “normal” (Gaussian) distribution of mean 0 and variance 1 (if any of the d_i are floats, they are first converted to integers by truncation). A single float randomly sampled from the distribution is returned if no argument is provided.
 
-`Example` 
+**Examples** 
 
-`>>> np.random.randn()`
 
-`2.1923875335537315 #random`
-
-`>>> 2.5 * np.random.randn(2, 4) + 3`
-
-`array([[-4.49401501,  4.00950034, -1.81814867,  7.29718677],[ 0.39924804,  4.68456316,  4.99394529,  4.84057254]]) #random`
 
 ## Steps Involved
 
