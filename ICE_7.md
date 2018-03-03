@@ -45,6 +45,10 @@ If positive, int_like or int-convertible arguments are provided, randn generates
 
 **Examples** 
 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/example1.JPG">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/example2.JPG">
+
 
 
 ## Steps Involved
