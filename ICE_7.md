@@ -15,3 +15,40 @@ Khushbu Shashikant Kolhe - 9
 
 ## Objective
 
+To write a Tensor Flow program for the following Task.Implement Linear Regression for the given data
+
+**trX=np.linespace(0,10,100)**
+
+**trY=4*trX+6**
+
+and report its 
+
+1. Training cost
+
+2. Testing cost 
+
+3. Absolute Mean Square Loss Difference.
+
+Also, add noise to the training data(trX,trY).
+
+## Features
+
+
+## Steps Involved
+
+**Source Code for the Linear Regression Python Code** 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/code1.JPG">
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/code2.JPG">
+
+Output was generated successfully.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/output1.png">
+
+So we have added noise for the training data and output was generated successfully. 
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_7/Documentation/output2.png">
+
+
+
