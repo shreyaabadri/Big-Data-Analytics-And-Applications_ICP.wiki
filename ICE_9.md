@@ -31,12 +31,31 @@ TensorFlow is an open source software library for numerical computation using da
 
 ### MNIST Classification
 
+MNIST is a simple computer vision dataset. It consists of images of handwritten digits like these:
+
+<img src="
+
+It also includes labels for each image, telling us which digit it is. For example, the labels for the above images are 5, 0, 4, and 1.
+
+The MNIST data is hosted on Yann LeCun's website. If you are copying and pasting in the code from this tutorial, start here with these two lines of code which will download and read in the data automatically:
+
+<img src="
+
+<img src="
+
+Each image in MNIST has a corresponding label, a number between 0 and 9 representing the digit drawn in the image.
 
 ### Convolutional Neural Network 
 
 In machine learning, a convolutional neural network (CNN, or ConvNet) is a type of feed-forward artificial neural network in which the connectivity pattern between its neurons is inspired by the organization of the animal visual cortex. Individual cortical neurons respond to stimuli in a restricted region of space known as the receptive field. The receptive fields of different neurons partially overlap such that they tile the visual field. The response of an individual neuron to stimuli within its receptive field can be approximated mathematically by a convolution operation.Convolutional networks were inspired by biological processes and are variations of multilayer perceptrons designed to use minimal amounts of preprocessing.They have wide applications in image and video recognition, recommender systems and natural language processing.
 
+### AdamOptimizer
 
+The Adam optimization algorithm is an extension to stochastic gradient descent that has recently seen broader adoption for deep learning applications in computer vision and natural language processing.A learning rate is maintained for each network weight (parameter) and separately adapted as learning unfolds.
+
+### AdagradOptimizer
+
+Adaptive Gradient Algorithm (AdaGrad) that maintains a per-parameter learning rate that improves performance on problems with sparse gradients (e.g. natural language and computer vision problems).
 
 ## Steps Involved
 
@@ -177,6 +196,14 @@ Now opening the link generated to view the tensorboard.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfilterhist.png">
 
+## Comparing accuracy of AdamOptimizer and AdagradOptimizer
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/accuracy.JPG">
+
+Based on the MNIST data considered, the AdamOptimizer with using filter size of 32 and 64 has a higher accuracy of 94.66%.
+
+On comparing the accuracies of AdamOptimizer and AdagradOptimizer, we can see that AdamOptimizer has better accuracy in general.
+ 
 ## Source Code 
 
 ### AdamOptimizer with original filter size 32 and 64
@@ -217,3 +244,7 @@ Khushbu Shashikant Kolhe(9) - 50%
 https://www.tensorflow.org/api_guides/python/train
 
 http://cv-tricks.com/tensorflow-tutorial/training-convolutional-neural-network-for-image-classification/
+
+https://www.tensorflow.org/api_docs/python/tf/train/AdamOptimizer
+
+https://www.tensorflow.org/api_docs/python/tf/train/AdagradOptimizer
