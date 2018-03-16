@@ -48,9 +48,11 @@ This is the code given for tutorial. Here AdamOptimizer is used with filter size
 
 Log file was generated successfully.
 
-### Accuracy is 94.66%
+**Accuracy is 94.66%**
 
-Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+Now to view the tensorboard for our CNN model, we have used the command 
+
+**tensorboard --logdir=logs**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalwithtensorboard.JPG">
 
@@ -81,9 +83,11 @@ Here AdamOptimizer is used with filter size of 16, 36 and 128.
 
 Log file was generated successfully.
 
-### Accuracy is 94.66%
+**Accuracy is 89.89%**
 
-Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+Now to view the tensorboard for our CNN model, we have used the command 
+
+**tensorboard --logdir=logs**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltertensorboard.JPG">
 
@@ -113,9 +117,11 @@ This is the code given for tutorial. Here AdagradOptimizer is used with filter s
 
 Log file was generated successfully.
 
-### Accuracy is 94.66%
+**Accuracy is 53.96%**
 
-Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+Now to view the tensorboard for our CNN model, we have used the command 
+
+**tensorboard --logdir=logs**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradtensorboard.JPG">
 
@@ -145,9 +151,11 @@ This is the code given for tutorial. Here AdagradOptimizer is used with filter s
 
 Log file was generated successfully.
 
-### Accuracy is 94.66%
+**Accuracy is 17.17%**
 
-Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+Now to view the tensorboard for our CNN model, we have used the command 
+
+**tensorboard --logdir=logs**
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltertensorboard.JPG">
 
