@@ -15,6 +15,13 @@ Khushbu Shashikant Kolhe - 9
 
 ## Objective
 
+To implement CNN model for the given MNIST data.
+
+1. Train CNN model using different optimizers and compare their results.
+
+2. Change the configuration of the CNN model. Use filter size 16, 36 and 128 . Report the results.
+
+3. Show the tensor board of the tasks
 
 ## Features
 
@@ -34,7 +41,21 @@ TensorFlow is an open source software library for numerical computation using da
 
 ## Source Code 
 
+### AdamOptimizer with original filter size 32 and 64
 
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_9/Source%20Code/original
+
+### AdagradOptimizer with original filter size 32 and 64
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_9/Source%20Code/adagradoptimizer
+
+### AdamOptimizer with filter size 16, 36 and 128
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_9/Source%20Code/filter
+
+### AdagradOptimizer with filter size 16, 36 and 128
+
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_9/Source%20Code/optimizerfilter
 
 ## Configuration 
 
@@ -55,3 +76,6 @@ Khushbu Shashikant Kolhe(9) - 50%
 
 ## References
 
+https://www.tensorflow.org/api_guides/python/train
+
+http://cv-tricks.com/tensorflow-tutorial/training-convolutional-neural-network-for-image-classification/
