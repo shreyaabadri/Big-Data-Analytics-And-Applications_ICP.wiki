@@ -33,15 +33,15 @@ TensorFlow is an open source software library for numerical computation using da
 
 MNIST is a simple computer vision dataset. It consists of images of handwritten digits like these:
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/5041.JPG">
 
 It also includes labels for each image, telling us which digit it is. For example, the labels for the above images are 5, 0, 4, and 1.
 
 The MNIST data is hosted on Yann LeCun's website. If you are copying and pasting in the code from this tutorial, start here with these two lines of code which will download and read in the data automatically:
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/code.JPG">
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/image.JPG">
 
 Each image in MNIST has a corresponding label, a number between 0 and 9 representing the digit drawn in the image.
 
