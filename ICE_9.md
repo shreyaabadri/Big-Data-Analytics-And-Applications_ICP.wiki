@@ -32,12 +32,142 @@ TensorFlow is an open source software library for numerical computation using da
 ### MNIST Classification
 
 
+### Convolutional Neural Network 
+
+In machine learning, a convolutional neural network (CNN, or ConvNet) is a type of feed-forward artificial neural network in which the connectivity pattern between its neurons is inspired by the organization of the animal visual cortex. Individual cortical neurons respond to stimuli in a restricted region of space known as the receptive field. The receptive fields of different neurons partially overlap such that they tile the visual field. The response of an individual neuron to stimuli within its receptive field can be approximated mathematically by a convolution operation.Convolutional networks were inspired by biological processes and are variations of multilayer perceptrons designed to use minimal amounts of preprocessing.They have wide applications in image and video recognition, recommender systems and natural language processing.
+
+
 
 ## Steps Involved
 
+### AdamOptimizer (filter size of 32 and 64)
+
+This is the code given for tutorial. Here AdamOptimizer is used with filter size of 32 and 64.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/original.JPG">
+
+Log file was generated successfully.
+
+### Accuracy is 94.66%
+
+Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalwithtensorboard.JPG">
+
+Now opening the link generated to view the tensorboard.
+
+**Cross-Entropy**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalcrossentropy.png">
+
+**Distribution**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originaldist.png">
+
+**Graph**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalgraph.png">
+
+**Histogram**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalhist.png">
 
 
+### AdamOptimizer (filter size of 16, 36 and 128)
 
+Here AdamOptimizer is used with filter size of 16, 36 and 128.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfilter.JPG">
+
+Log file was generated successfully.
+
+### Accuracy is 94.66%
+
+Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltertensorboard.JPG">
+
+Now opening the link generated to view the tensorboard.
+
+**Cross-Entropy**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltercrossentropy.png">
+
+**Distribution**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfilterdist.png">
+
+**Graph**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltergraph.png">
+
+**Histogram**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfilterhist.png">
+
+### AdagradOptimizer (filter size of 32 and 64)
+
+This is the code given for tutorial. Here AdagradOptimizer is used with filter size of 32 and 64.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagrad.JPG">
+
+Log file was generated successfully.
+
+### Accuracy is 94.66%
+
+Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradtensorboard.JPG">
+
+Now opening the link generated to view the tensorboard.
+
+**Cross-Entropy**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradcrossentropy.png">
+
+**Distribution**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagraddist.png">
+
+**Graph**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradgraph.png">
+
+**Histogram**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradhist.png">
+
+### AdagradOptimizer (filter size of 16, 36 and 128)
+
+This is the code given for tutorial. Here AdagradOptimizer is used with filter size of 16, 36 and 128.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfilter.JPG">
+
+Log file was generated successfully.
+
+### Accuracy is 94.66%
+
+Now to view the tensorboard for our CNN model, we have used the command **tensorboard --logdir=logs**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltertensorboard.JPG">
+
+Now opening the link generated to view the tensorboard.
+
+**Cross-Entropy**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltercrossentropy.png">
+
+**Distribution**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfilterdist.png">
+
+**Graph**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltergraph.png">
+
+**Histogram**
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfilterhist.png">
 
 ## Source Code 
 
