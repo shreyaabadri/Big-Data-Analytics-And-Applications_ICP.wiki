@@ -81,6 +81,8 @@ Now opening the link generated to view the tensorboard.
 
 **Cross-Entropy**
 
+The cross entropy has decreased very slowly from approx. 5.00 in first epoch to approx. 0.30 in the 500th epoch.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalcrossentropy.png">
 
 **Distribution**
@@ -89,9 +91,13 @@ Now opening the link generated to view the tensorboard.
 
 **Graph**
 
+The graph visualization helps to understand the complicated tensorflow computation. 
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalgraph.png">
 
 **Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time. 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/originalhist.png">
 
@@ -116,6 +122,8 @@ Now opening the link generated to view the tensorboard.
 
 **Cross-Entropy**
 
+The cross entropy has decreased very slowly from approx. 2.70 in first epoch to approx. 0.50 in the 500th epoch.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltercrossentropy.png">
 
 **Distribution**
@@ -124,9 +132,13 @@ Now opening the link generated to view the tensorboard.
 
 **Graph**
 
+The graph visualization helps to understand the complicated tensorflow computation
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfiltergraph.png">
 
 **Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time. 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adamwithfilterhist.png">
 
@@ -150,6 +162,8 @@ Now opening the link generated to view the tensorboard.
 
 **Cross-Entropy**
 
+The cross entropy has decreased very slowly from approx. 12.00 in first epoch to approx. 4.00 in the 500th epoch.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradcrossentropy.png">
 
 **Distribution**
@@ -158,9 +172,13 @@ Now opening the link generated to view the tensorboard.
 
 **Graph**
 
+The graph visualization helps to understand the complicated tensorflow computation
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradgraph.png">
 
 **Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradhist.png">
 
@@ -184,6 +202,9 @@ Now opening the link generated to view the tensorboard.
 
 **Cross-Entropy**
 
+
+The cross entropy has decreased very slowly from approx. 3.20 in first epoch to approx. 2.40 in the 500th epoch.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltercrossentropy.png">
 
 **Distribution**
@@ -192,9 +213,13 @@ Now opening the link generated to view the tensorboard.
 
 **Graph**
 
+The graph visualization helps to understand the complicated tensorflow computation.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfiltergraph.png">
 
 **Histogram**
+
+The histogram shows how the distribution of tensors like weight, bias, cross_entropy has changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_9/Documentation/adagradwithfilterhist.png">
 
