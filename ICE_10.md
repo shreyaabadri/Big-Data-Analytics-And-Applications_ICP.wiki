@@ -84,11 +84,11 @@ TensorFlow is an open source software library for numerical computation using da
 
 ### For 100 iterations
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_100iterations">
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_100iterations
 
 ### For 200 iterations
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_200iterations">
+https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_200iterations
 
 
 ## Configuration 
