@@ -79,3 +79,33 @@ TensorFlow is an open source software library for numerical computation using da
 
 
 ### For 200 iterations
+
+## Source Code 
+
+### For 100 iterations
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_100iterations">
+
+### For 200 iterations
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/tree/master/ICE_10/Source%20Code/RetrainInceptionFinalLayer_200iterations">
+
+
+## Configuration 
+
+* PyCharm  
+
+* Tensorflow using Anaconda 3
+
+* Python 3.6 
+
+
+## Contribution
+
+We contributed equally for this assignment.
+
+Shreyaa Sridhar(21) - 50%
+
+Khushbu Shashikant Kolhe(9) - 50%
+
+## References
