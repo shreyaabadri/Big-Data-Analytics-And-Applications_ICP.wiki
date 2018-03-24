@@ -64,7 +64,7 @@ Then we run the **label_image.py** to check what it predicts more.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/label_image.png">
 
-Here it shows roses with an accuracy of **65.8%** and sunflower is **21%** and tulips **13.1%**
+Here it shows roses with an accuracy of **65.8%** , sunflower is **21%** and tulips **13.1%**
 
 Output_labels.txt was generated on running the code.
  
