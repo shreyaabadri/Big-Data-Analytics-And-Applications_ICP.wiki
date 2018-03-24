@@ -129,7 +129,7 @@ We are first retaining with 200 iterations.
 
 Retrain logs are obtained.In the logs there are separate folders for train and validation.
 
-**Accuracy of our model is 88.6%**
+**Accuracy of our model is 92.4%**
 
 We are using the same test image to predict the object.
 
@@ -137,7 +137,7 @@ Then we run the **label_image.py** to check what it predicts more.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/label_image.png">
 
-Here it shows roses with an accuracy of **65.8%** and sunflower is **21%** and tulips **13.1%**
+Here it shows roses with an accuracy of **76.3%** , tulips is **12.2%** and sunflower is **11.4%**
 
 Output_labels.txt was generated on running the code.
  
