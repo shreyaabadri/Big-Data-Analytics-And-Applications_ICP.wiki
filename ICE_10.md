@@ -214,8 +214,19 @@ The following shows the activations, pre-activations, biases histogram and weigh
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/hist_ft2.png">
 
+## Discussions on Accuracy
 
+<img src="
 
+On comparing the accuracy of our model for 100 and 200 iterations, we can see that the accuracy is 91.4% which is more when we use 200 iterations. So our model works better when we use 200 iterations.
+
+Now when testing the accuracy of the objects in the test image, 
+
+<img src=" 
+
+Here we can see in both 100 and 200 iterations the accuracy is more for roses. But when we use 200 iterations, the next best image predicted is tulips which is not even in the test image. In that case, 100 iterations model works better. It predicts the second best as Sunflower which is present in the image.
+
+ 
 ## Source Code 
 
 ### For 100 iterations
