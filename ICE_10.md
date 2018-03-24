@@ -139,7 +139,7 @@ We are first retaining with 200 iterations.
 
 Retrain logs are obtained.In the logs there are separate folders for train and validation.
 
-**Accuracy of our model is 92.4%**
+**Accuracy of our model is 91.1%**
 
 We are using the same test image to predict the object.
 
