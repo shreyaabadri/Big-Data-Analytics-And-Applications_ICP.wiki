@@ -216,13 +216,13 @@ The following shows the activations, pre-activations, biases histogram and weigh
 
 ## Discussions on Accuracy
 
-<img src="
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/accuracy1.JPG">
 
 On comparing the accuracy of our model for 100 and 200 iterations, we can see that the accuracy is 91.4% which is more when we use 200 iterations. So our model works better when we use 200 iterations.
 
 Now when testing the accuracy of the objects in the test image, 
 
-<img src=" 
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/accuracy2.JPG"> 
 
 Here we can see in both 100 and 200 iterations the accuracy is more for roses. But when we use 200 iterations, the next best image predicted is tulips which is not even in the test image. In that case, 100 iterations model works better. It predicts the second best as Sunflower which is present in the image.
 
@@ -256,3 +256,9 @@ Shreyaa Sridhar(21) - 50%
 Khushbu Shashikant Kolhe(9) - 50%
 
 ## References
+
+https://www.tensorflow.org/tutorials/image_recognition
+
+https://www.tensorflow.org/tutorials/image_retraining
+
+https://becominghuman.ai/transfer-learning-retraining-inception-v3-for-custom-image-classification-2820f653c557
