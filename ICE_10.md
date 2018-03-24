@@ -135,7 +135,7 @@ The following shows the activations, pre-activations, biases histogram and weigh
 
 We are first retaining with 200 iterations.
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/retrain.png">
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/retrain200.png">
 
 Retrain logs are obtained.In the logs there are separate folders for train and validation.
 
