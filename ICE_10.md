@@ -41,37 +41,78 @@ GoogLeNet architecture with nine inception modules is
 
 ## Steps Involved
 
+
+In this exercise, we are using flower images of roses, tulips and sunflower as input. First, we care retraining the final layer of our model and obtaining the accuracy.
+
+Then we use a test image to evaluate, which contains different objects and check the prediction of what it predicts more.
+
 ### For 100 iterations
 
-<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/test%20image.png">
+We are first retaining with 100 iterations.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/retrain.png">
 
+Retrain logs are obtained.In the logs there are separate folders for train and validation.
+
+**Accuracy of our model is 88.6%**
+
+We are using the following test image to predict the object.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/test%20image.png">
+
+Then we run the **label_image.py** to check what it predicts more.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/label_image.png">
 
+Here it shows roses with an accuracy of **65.8%** and sunflower is **21%** and tulips **13.1%**
+
+Output_labels.txt was generated on running the code.
+ 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/output_labels.png">
 
 **Tensorboard for retrain_logs**
 
+Here we have run the retrain_logs to view the tensorboard of train and validation logs.
+
+First, we ran the command to visualize the tensorboard
+
+**tensorboard --logdir=retrain_logs**
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/tensorboard.png">
+
+The following is the legend for our visualizations, where train is in orange and validation is in blue.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/legend.JPG">
 
+We can see how the accuracy increases for 100 iterations for train and validation.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/accuracy.png">
+
+Here we can see how the cross-entropy decreases for 100 iterations for train and validation.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/cross-entropy.png">
 
+This shows the summaries of Biases for min, max, standard deviation and mean.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/final_training.png">
+
+This shows the summaries of Weights for min, max, standard deviation and mean.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/final_training%202.png">
 
+The graph shows the 
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/graph100.JPG">
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/dist_activations.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/dist_finaltraining1.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/dist_ft2.png">
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/hist_activations.png">
 
@@ -82,31 +123,69 @@ GoogLeNet architecture with nine inception modules is
 
 ### For 200 iterations
 
+We are first retaining with 200 iterations.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/retrain.png">
 
+Retrain logs are obtained.In the logs there are separate folders for train and validation.
+
+**Accuracy of our model is 88.6%**
+
+We are using the same test image to predict the object.
+
+Then we run the **label_image.py** to check what it predicts more.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/label_image.png">
+
+Here it shows roses with an accuracy of **65.8%** and sunflower is **21%** and tulips **13.1%**
+
+Output_labels.txt was generated on running the code.
+ 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/output_labels.png">
 
 **Tensorboard for retrain_logs**
 
+Here we have run the retrain_logs to view the tensorboard of train and validation logs.
+
+First, we ran the command to visualize the tensorboard
+
+**tensorboard --logdir=retrain_logs**
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/tensroboard.png">
+
+The following is the legend for our visualizations, where train is in orange and validation is in blue.
+
+<img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/legend.JPG">
+
+We can see how the accuracy increases for 200 iterations for train and validation.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/accuracy.png">
 
+
+Here we can see how the cross-entropy decreases for 200 iterations for train and validation.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/cross-entropy.png">
 
+This shows the summaries of Biases for min, max, standard deviation and mean.
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/final_training1.png">
+
+This shows the summaries of Weights for min, max, standard deviation and mean.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/ft2.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/graph.JPG">
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/dist_activations.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/dist_ft1.png">
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/dist_ft2.png">
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/hist_activations.png">
 
