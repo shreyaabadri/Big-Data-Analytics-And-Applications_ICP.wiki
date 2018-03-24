@@ -84,9 +84,13 @@ The following is the legend for our visualizations, where train is in orange and
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/legend.JPG">
 
+**Accuracy**
+
 We can see how the accuracy increases for 100 iterations for train and validation.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/accuracy.png">
+
+**Cross-entropy**
 
 Here we can see how the cross-entropy decreases for 100 iterations for train and validation.
 
@@ -100,11 +104,15 @@ This shows the summaries of Weights for min, max, standard deviation and mean.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/final_training%202.png">
 
-The graph shows the 
+**Graph** 
+
+The graph visualization helps to understand the complicated tensorflow computation. 
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/graph100.JPG">
 
-The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions.
+**Distributions**
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/dist_activations.png">
 
@@ -112,7 +120,9 @@ The following shows the activations, pre-activations, biases histogram and weigh
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/dist_ft2.png">
 
-The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms.
+**Histograms**
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/hist_activations.png">
 
@@ -158,10 +168,13 @@ The following is the legend for our visualizations, where train is in orange and
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/100_iterations/legend.JPG">
 
+**Accuracy**
+
 We can see how the accuracy increases for 200 iterations for train and validation.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/accuracy.png">
 
+**Cross-entropy**
 
 Here we can see how the cross-entropy decreases for 200 iterations for train and validation.
 
@@ -175,9 +188,15 @@ This shows the summaries of Weights for min, max, standard deviation and mean.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/ft2.png">
 
+**Graph**
+
+The graph visualization helps to understand the complicated tensorflow computation. 
+
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/graph.JPG">
 
-The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions.
+**Distributions**
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the distributions changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/dist_activations.png">
 
@@ -185,7 +204,9 @@ The following shows the activations, pre-activations, biases histogram and weigh
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/dist_ft2.png">
 
-The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms.
+**Histograms**
+
+The following shows the activations, pre-activations, biases histogram and weights histogram for the histograms changed over time.
 
 <img src="https://github.com/shreyaabadri/Big-Data-Analytics-And-Applications_ICP/blob/master/ICE_10/Documentation/200_iterations/hist_activations.png">
 
